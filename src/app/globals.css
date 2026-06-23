@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
+
+/* Thin custom scrollbar for code blocks */
+.scroll-thin::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+/* Reusable bits */
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-5;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 disabled:opacity-50;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200;
+}
+
+.label {
+  @apply mb-1.5 block text-sm font-medium text-slate-700;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-sm;
+}
+
+.textarea {
+  @apply w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200;
+}
+
+/* Rendered markdown (changelog) */
+.prose-cl h1 { @apply text-xl font-bold mt-4 mb-2; }
+.prose-cl h2 { @apply text-lg font-bold mt-4 mb-2; }
+.prose-cl h3 { @apply text-base font-semibold mt-3 mb-1; }
+.prose-cl p { @apply my-2 text-slate-600 leading-relaxed; }
+.prose-cl ul { @apply my-2 list-disc pl-5 text-slate-600; }
+.prose-cl ol { @apply my-2 list-decimal pl-5 text-slate-600; }
+.prose-cl li { @apply my-1; }
+.prose-cl a { @apply text-brand-600 underline; }
+.prose-cl code { @apply rounded bg-slate-100 px-1.5 py-0.5 text-sm; }
+.prose-cl strong { @apply font-semibold text-slate-800; }
+.prose-cl img { @apply rounded-lg my-3 max-w-full; }
